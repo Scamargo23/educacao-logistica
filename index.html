@@ -3,26 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Educação Logística - Conceitos, Modais e Cadeia de Suprimentos</title>
+  <title>Educação Logística: Modais e Cadeia de Suprimentos</title>
   
   <!-- Favicon (Evita perda de pontos na auditoria do Seomator) -->
   <link rel="icon" href="img/icons.png" type="image/png">
 
   <!-- Metatags Gerais para Mecanismos de Busca (Google) -->
-  <meta name="description" content="Portal educativo sobre Logística Integrada: conceitos fundamentais, modais de transporte, logística reversa, infraestrutura e simulação de fretes na cadeia de suprimentos.">
+  <meta name="description" content="Portal sobre Logística Integrada: conceitos fundamentais, modais de transporte, logística reversa, infraestrutura portuária e simulação de operações.">
   <meta name="keywords" content="logística integrada, cadeia de suprimentos, modais de transporte, logística reversa, armazenagem, transporte multimodal">
   <meta name="author" content="Portal Educação Logística">
   <meta name="robots" content="index, follow">
-  <!-- ATENÇÃO: Substitua pelo link real do seu GitHub Pages antes de enviar -->
   <link rel="canonical" href="https://scamargo23.github.io/educacao-logistica/">
 
   <!-- Metatags Open Graph (Mídias Sociais) -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Portal Educação Logística">
-  <meta property="og:title" content="Educação Logística - Conceitos, Modais e Cadeia de Suprimentos">
+  <meta property="og:title" content="Educação Logística: Modais e Cadeia de Suprimentos">
   <meta property="og:description" content="Compreenda o fluxo de materiais, modais de transporte, infraestrutura portuária e simule operações na cadeia de suprimentos global.">
-  <!-- ATENÇÃO: Substitua pelos links reais do seu GitHub Pages antes de enviar -->
   <meta property="og:url" content="https://scamargo23.github.io/educacao-logistica/">
   <meta property="og:image" content="https://scamargo23.github.io/educacao-logistica/img/imagem1.jpg">
   <meta property="og:image:alt" content="Ilustração do planejamento global e rotas da gestão de logística">
@@ -33,7 +31,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
   
   <!-- Estilos CSS -->
- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/modern-normalize@3.0.1/modern-normalize.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/modern-normalize@3.0.1/modern-normalize.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -47,7 +45,7 @@
 
       <!-- Menu Hambúrguer sem JavaScript (Checkbox Hack) -->
       <nav class="nav-principal" aria-label="Menu principal">
-        <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir ou fechar menu de navegação">
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" title="Abrir ou fechar menu de navegação" aria-label="Abrir ou fechar menu de navegação">
         <label for="menu-toggle" class="menu-icon">
           <span class="barras"></span>
         </label>
@@ -163,23 +161,23 @@
       <form class="form-grid-duas-colunas" action="#" method="post">
         <!-- Tipo 1: text -->
         <label for="sim-rota">Rota (Origem e Destino):</label>
-        <input type="text" id="sim-rota" name="rota" placeholder="Ex: Porto de Rio Grande/RS até Campinas/SP" required>
+        <input type="text" id="sim-rota" name="rota" title="Informe a rota de origem e destino" placeholder="Ex: Porto de Rio Grande/RS até Campinas/SP" required>
 
         <!-- Tipo 2: email -->
         <label for="sim-email">E-mail Corporativo:</label>
-        <input type="email" id="sim-email" name="email_corporativo" placeholder="operacoes@empresa.com.br" autocomplete="email" required>
+        <input type="email" id="sim-email" name="email_corporativo" title="Informe seu e-mail corporativo" placeholder="operacoes@empresa.com.br" autocomplete="email" required>
 
         <!-- Tipo 3: number -->
         <label for="sim-peso">Peso Bruto da Carga (kg):</label>
-        <input type="number" id="sim-peso" name="peso_kg" min="1" max="500000" step="1" placeholder="Ex: 2500" required>
+        <input type="number" id="sim-peso" name="peso_kg" title="Informe o peso bruto da carga em quilogramas" min="1" max="500000" step="1" placeholder="Ex: 2500" required>
 
         <!-- Tipo 4: date -->
         <label for="sim-data">Data Prevista de Embarque:</label>
-        <input type="date" id="sim-data" name="data_embarque" required>
+        <input type="date" id="sim-data" name="data_embarque" title="Selecione a data prevista de embarque" required>
 
         <!-- Tipo 5: select -->
         <label for="sim-modal">Modal de Transporte:</label>
-        <select id="sim-modal" name="modal_transporte" required>
+        <select id="sim-modal" name="modal_transporte" title="Selecione o modal de transporte desejado" required>
           <option value="">Selecione o modal desejado...</option>
           <option value="rodoviario">Rodoviário</option>
           <option value="aquaviario">Aquaviário / Marítimo</option>
@@ -190,7 +188,7 @@
 
         <!-- Tipo 6: textarea -->
         <label for="sim-detalhes" class="label-topo">Características da Carga:</label>
-        <textarea id="sim-detalhes" name="detalhes_carga" rows="4" placeholder="Descreva dimensões, necessidade de refrigeração ou cuidados especiais..."></textarea>
+        <textarea id="sim-detalhes" name="detalhes_carga" title="Descreva as características da carga" rows="4" placeholder="Descreva dimensões, necessidade de refrigeração ou cuidados especiais..."></textarea>
 
         <span class="grid-espacador" aria-hidden="true"></span>
         <button type="submit" class="btn-enviar">Solicitar Simulação</button>
@@ -247,17 +245,17 @@
       <form class="formulario-contato" action="#" method="post">
         <div class="campo-grupo">
           <label for="nome">Nome Completo:</label>
-          <input type="text" id="nome" name="nome" placeholder="Digite seu nome" autocomplete="name" required>
+          <input type="text" id="nome" name="nome" title="Digite seu nome completo" placeholder="Digite seu nome" autocomplete="name" required>
         </div>
 
         <div class="campo-grupo">
           <label for="email">E-mail:</label>
-          <input type="email" id="email" name="email" placeholder="seuemail@dominio.com" autocomplete="email" required>
+          <input type="email" id="email" name="email" title="Digite seu endereço de e-mail" placeholder="seuemail@dominio.com" autocomplete="email" required>
         </div>
 
         <div class="campo-grupo">
           <label for="mensagem">Mensagem:</label>
-          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..." required></textarea>
+          <textarea id="mensagem" name="mensagem" title="Escreva sua mensagem" rows="5" placeholder="Escreva sua mensagem aqui..." required></textarea>
         </div>
 
         <button type="submit" class="btn-enviar">Enviar Mensagem</button>
