@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Educação Logística: Modais e Cadeia de Suprimentos</title>
   
-  <!-- Favicon (Evita perda de pontos na auditoria do Seomator) -->
+  <!-- Favicon e Ícones Mobile -->
   <link rel="icon" href="img/icons.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/icons.png">
 
   <!-- Metatags Gerais para Mecanismos de Busca (Google) -->
   <meta name="description" content="Portal sobre Logística Integrada: conceitos fundamentais, modais de transporte, logística reversa, infraestrutura portuária e simulação de operações.">
@@ -24,6 +25,26 @@
   <meta property="og:url" content="https://scamargo23.github.io/educacao-logistica/">
   <meta property="og:image" content="https://scamargo23.github.io/educacao-logistica/img/imagem1.jpg">
   <meta property="og:image:alt" content="Ilustração do planejamento global e rotas da gestão de logística">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="450">
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Educação Logística: Modais e Cadeia de Suprimentos">
+  <meta name="twitter:description" content="Portal sobre Logística Integrada: conceitos fundamentais, modais de transporte, logística reversa e simulação de operações.">
+  <meta name="twitter:image" content="https://scamargo23.github.io/educacao-logistica/img/imagem1.jpg">
+
+  <!-- Dados Estruturados (Schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Portal Educação Logística",
+    "url": "https://scamargo23.github.io/educacao-logistica/",
+    "description": "Portal sobre Logística Integrada: conceitos fundamentais, modais de transporte, logística reversa, infraestrutura portuária e simulação de operações.",
+    "inLanguage": "pt-BR"
+  }
+  </script>
 
   <!-- Importação do Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -45,9 +66,9 @@
 
       <!-- Menu Hambúrguer sem JavaScript (Checkbox Hack) -->
       <nav class="nav-principal" aria-label="Menu principal">
-        <input type="checkbox" id="menu-toggle" class="menu-toggle" title="Abrir ou fechar menu de navegação" aria-label="Abrir ou fechar menu de navegação">
-        <label for="menu-toggle" class="menu-icon">
-          <span class="barras"></span>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" title="Abrir ou fechar menu de navegação">
+        <label for="menu-toggle" class="menu-icon" aria-label="Abrir ou fechar menu de navegação">
+          <span class="barras" aria-hidden="true"></span>
         </label>
         
         <ul class="menu-lista">
